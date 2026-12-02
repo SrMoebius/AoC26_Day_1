@@ -31,9 +31,9 @@ int main() {
              << ordenados[i].second << '\n';
     }
 
-    double result = 1.0;
+    long long result = 1LL;
     result = ordenados[0].first * ordenados[1].first * ordenados[2].first;
-    cout << result << '\n';
+    cout << "Result: " << result << '\n';
 
 
     return 0;
